@@ -43,3 +43,8 @@ bin/
 *.pem
 .env
 __pycache__
+
+logs/
+*.h5
+*.npy
+*.keras
